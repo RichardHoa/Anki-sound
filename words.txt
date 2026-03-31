@@ -1,0 +1,45 @@
+wardrobe
+desk
+pencil
+pen
+notebook
+pencil case
+handheld mirror
+table lamp
+book
+drawer
+eraser
+ruler
+correction pen
+Mathematics
+Physics
+Literature
+History
+Geographics
+desk compartment
+backpack
+bicycle
+electric bicycle
+electric motorbike
+helmet
+bowl
+spoon
+chopstick
+snack
+icecream
+refrigerator
+bathroom
+television
+bed room
+window
+bed
+bed sheet
+money safe
+suitcase
+computer
+laptop
+calculator
+wallet
+saving money
+store
+motorbike

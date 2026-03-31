@@ -42,5 +42,3 @@ pip install -r requirements.txt
 
 ## 📜 License
 This project is licensed under the MIT License. Feel free to use, modify, and distribute. Please credit [mrcracked](https://github.com/mrcracked) and this repository.
-# Anki-sound
-# Anki-sound

@@ -1,5 +1,110 @@
-geographics
-history
-literature
-math
-physics
+blood
+menstruation
+sanitary pad
+respiratory system
+lung
+heart
+stomach
+larynx
+trachea
+bronchioles
+throat
+nose
+tongue
+tooth
+ear
+eye
+nervous system
+nerve
+brain
+spinal cord
+platelets
+white blood cell
+red blood cell
+toilet
+immunity
+antibody
+digestive system
+nutrition
+joint
+anus
+bidet sprayer
+bar soap
+hair conditioner
+shampoo
+shower gel
+feminine wash
+exfoliant
+clay mask
+wheelchair
+car
+tank
+ambulance
+police car
+teddy bear
+pillow
+bolster pillow
+water bottle
+hair rollers
+crochet flower
+comb
+runny nose
+stroke
+kidney stone
+virus
+vaccine
+urine
+kidney transplant
+surgery
+treatment
+addictive substance
+disorder
+depression
+delusion
+cell
+myopia
+farsightedness
+astigmatism
+presbyopia
+hormone
+infertility
+deck of card
+charger
+electrical outlet
+camera
+door lock
+shuttlecock
+badminton racket
+nail file
+lime
+fruit
+milk
+cow
+dog
+cat
+sink
+foot mat
+towel
+comb
+nail clipper
+razor
+curry
+chili pepper
+salt
+sugar
+chili sauce
+ketchup
+cooked food
+raw food
+boil
+stretch
+fry
+shake
+sugar beet
+strawberry
+lemongrass
+eel
+sword
+cactus
+leaf
+root
